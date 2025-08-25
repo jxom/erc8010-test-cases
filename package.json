@@ -1,0 +1,29 @@
+{
+	"name": "erc8010-test-cases",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"check": "biome check index.ts --write --unsafe",
+		"test": "node --env-file=.env --experimental-test-coverage --test index.ts",
+		"test:only": "node --env-file=.env --test-only --test index.ts"
+	},
+	"devEngines": {
+		"runtime": {
+			"name": "node",
+			"version": ">=22.18",
+			"onFail": "error"
+		},
+		"packageManager": {
+			"name": "pnpm",
+			"version": ">=10.15.0",
+			"onFail": "error"
+		}
+	},
+	"dependencies": {
+		"@biomejs/biome": "^2.2.2",
+		"@types/node": "latest",
+		"ox": "^0.8.8",
+		"typescript": "latest",
+		"viem": "^2.35.1"
+	}
+}
